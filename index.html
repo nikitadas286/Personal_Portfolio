@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikita Laki Das | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Header/Navigation -->
+    <header class="fixed w-full bg-white shadow-sm z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold gradient-text">Nikita Laki Das</div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                    <div class="mode-toggle" id="mode-toggle"></div>
+                    <button class="md:hidden focus:outline-none" id="menu-toggle">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden mt-4" id="mobile-menu">
+                <div class="flex flex-col space-y-3">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 relative overflow-hidden">
+        <div class="particles" id="particles"></div>
+        <div class="container mx-auto px-6 py-20 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0 fade-in">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Hi, I'm <span class="gradient-text typing-animation">Nikita Laki Das</span></h1>
+                <h2 class="text-2xl md:text-3xl font-semibold mb-6 text-gray-600">Full Stack Developer</h2>
+                <p class="text-lg mb-8 text-gray-600 max-w-lg">I build exceptional digital experiences with clean, efficient code and modern design principles.</p>
+                <div class="flex space-x-4">
+                    <a href="Nikita_laki_Das_Job.pdf" class="px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-600 text-white rounded-full font-medium btn-animate">Download Resume</a>
+                    <a href="#projects" class="px-6 py-3 border-2 border-gray-300 text-gray-700 rounded-full font-medium btn-animate hover:bg-gray-100 transition-all duration-300">View Work</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center fade-in">
+                <div class="relative w-64 h-64 md:w-80 md:h-80">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-20 blur-xl"></div>
+                    <div class="relative w-full h-full flex items-center justify-center">
+                        <img src="nik_image.jpg" alt="Profile" class="w-56 h-56 md:w-72 md:h-72 rounded-full object-cover border-4 border-white shadow-xl floating">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 gradient-text fade-in">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-10 md:mb-0 flex justify-center fade-in">
+                    <div class="relative w-64 h-64">
+                        <div class="absolute -inset-4 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-20 blur-xl"></div>
+                        <img src="nik_image.jpg" alt="About" class="w-full h-full rounded-full object-cover border-4 border-white shadow-lg floating">
+                    </div>
+                </div>
+                <div class="md:w-2/3 md:pl-12 fade-in">
+                    <h3 class="text-2xl font-semibold mb-4">Who am I?</h3>
+                    <p class="text-gray-600 mb-6">I'm Nikita Laki Das, a passionate Full Stack Developer with expertise in both front-end and back-end technologies. I specialize in creating responsive, user-friendly web applications with clean, maintainable code.</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="fade-in" style="animation-delay: 0.2s;">
+                            <h4 class="font-semibold mb-2">Education</h4>
+                            <p class="text-gray-600">Bachelor's in Computer Science</p>
+                            <p class="text-gray-500 text-sm">Swami Vivekananda University, 2023-2027</p>
+                        </div>
+                        <div class="fade-in" style="animation-delay: 0.4s;">
+                            <h4 class="font-semibold mb-2">Experience</h4>
+                            <p class="text-gray-600">Web Developer</p>
+                            <p class="text-gray-500 text-sm">Intern at ApexPlanet Software Pvt. Ltd., Aug,2025 -Present</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center fade-in" style="animation-delay: 0.6s;">
+                            <div class="w-3 h-3 rounded-full bg-blue-500 mr-2 animate-pulse"></div>
+                            <span class="text-gray-600">Frontend Development</span>
+                        </div>
+                        <div class="flex items-center fade-in" style="animation-delay: 0.8s;">
+                            <div class="w-3 h-3 rounded-full bg-purple-500 mr-2 animate-pulse"></div>
+                            <span class="text-gray-600">Backend Development</span>
+                        </div>
+                        <div class="flex items-center fade-in" style="animation-delay: 1.0s;">
+                            <div class="w-3 h-3 rounded-full bg-pink-500 mr-2 animate-pulse"></div>
+                            <span class="text-gray-600">UI/UX Design</span>
+                        </div>
+                        <div class="flex items-center fade-in" style="animation-delay: 1.2s;">
+                            <div class="w-3 h-3 rounded-full bg-indigo-500 mr-2 animate-pulse"></div>
+                            <span class="text-gray-600">Database Management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 gradient-text fade-in">My Skills</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Technical Skills -->
+                <div class="fade-in">
+                    <h3 class="text-xl font-semibold mb-6 flex items-center">
+                        <i class="fas fa-code mr-3 text-blue-500 animate-bounce"></i>
+                        <span>Technical Skills</span>
+                    </h3>
+                    
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">HTML/CSS</span>
+                                <span class="text-gray-500">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">JavaScript</span>
+                                <span class="text-gray-500">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">React.js</span>
+                                <span class="text-gray-500">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">PHP & MySQL</span>
+                                <span class="text-gray-500">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Programming Languages -->
+                <div class="fade-in" style="animation-delay: 0.3s;">
+                    <h3 class="text-xl font-semibold mb-6 flex items-center">
+                        <i class="fas fa-laptop-code mr-3 text-purple-500 animate-bounce"></i>
+                        <span>Programming Languages</span>
+                    </h3>
+                    
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Python</span>
+                                <span class="text-gray-500">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Java</span>
+                                <span class="text-gray-500">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">C</span>
+                                <span class="text-gray-500">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-medium">Typescript</span>
+                                <span class="text-gray-500">82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 82%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Additional Skills -->
+            <div class="mt-16">
+                <h3 class="text-xl font-semibold mb-6 flex items-center">
+                    <i class="fas fa-tools mr-3 text-pink-500"></i>
+                    <span>Additional Skills</span>
+                </h3>
+                
+                <div class="flex flex-wrap gap-4">
+                    <div class="px-4 py-2 bg-white rounded-full shadow-sm flex items-center">
+                        <i class="fab fa-git-alt mr-2 text-orange-500"></i>
+                        <span>Git</span>
+                    </div>
+                    <div class="px-4 py-2 bg-white rounded-full shadow-sm flex items-center">
+                        <i class="fas fa-server mr-2 text-green-500"></i>
+                        <span>REST APIs</span>
+                    </div>
+                    <div class="px-4 py-2 bg-white rounded-full shadow-sm flex items-center">
+                        <i class="fas fa-mobile-alt mr-2 text-indigo-500"></i>
+                        <span>Responsive Design</span>
+                    </div>
+                    <div class="px-4 py-2 bg-white rounded-full shadow-sm flex items-center">
+                        <i class="fas fa-database mr-2 text-yellow-500"></i>
+                        <span>Database Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 gradient-text fade-in">My Projects</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card h-80 rounded-xl overflow-hidden shadow-lg relative fade-in">
+                    <div class="project-inner w-full h-full">
+                        <div class="project-front bg-gradient-to-br from-blue-50 to-purple-50 p-6 flex flex-col justify-between h-full">
+                            <div>
+                                <div class="flex items-center justify-center w-16 h-16 bg-white rounded-lg shadow-md mb-4">
+                                    <i class="fas fa-cloud text-blue-500 text-2xl"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2">Weather App</h3>
+                                <p class="text-gray-600">It gives you accurate, location-based weather updates with a beautiful, modern interface.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded-full">HTML</span>
+                                <span class="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded-full">CSS</span>
+                                <span class="px-2 py-1 bg-green-100 text-green-800 text-xs rounded-full">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-back bg-gradient-to-br from-blue-500 to-purple-600 text-white p-6 flex flex-col justify-center items-center">
+                            <h3 class="text-xl font-bold mb-4 text-center">Weather App</h3>
+                            <p class="text-center mb-6">Real-time weather data for your current location,Hourly & 7-day forecasts Dynamic background animations based on weather conditions Temperature, humidity, wind speed & more Light & Dark mode support</p>
+                            <a href="https://github.com/nikitadas286/Weather_App" class="px-4 py-2 bg-white text-blue-600 rounded-full font-medium">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card h-80 rounded-xl overflow-hidden shadow-lg relative fade-in" style="animation-delay: 0.2s;">
+                    <div class="project-inner w-full h-full">
+                        <div class="project-front bg-gradient-to-br from-pink-50 to-purple-50 p-6 flex flex-col justify-between h-full">
+                            <div>
+                                <div class="flex items-center justify-center w-16 h-16 bg-white rounded-lg shadow-md mb-4">
+                                    <i class="fas fa-hospital text-pink-500 text-2xl"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2">Hospital Management App</h3>
+                                <p class="text-gray-600">User friendly MediCare App with interactive UI</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded-full">HTML</span>
+                                <span class="px-2 py-1 bg-yellow-100 text-yellow-800 text-xs rounded-full">CSS</span>
+                                <span class="px-2 py-1 bg-red-100 text-red-800 text-xs rounded-full">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-back bg-gradient-to-br from-pink-500 to-purple-600 text-white p-6 flex flex-col justify-center items-center">
+                            <h3 class="text-xl font-bold mb-4 text-center">Hospital Management App</h3>
+                            <p class="text-center mb-6">MediCare is a web-based platform makes booking and managing medical appointments fast, simple, and accessible. It is responsive website consisting register, login , booking appointment</p>
+                            <a href="https://github.com/nikitadas286/Hospital_Management_App" class="px-4 py-2 bg-white text-pink-600 rounded-full font-medium">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card h-80 rounded-xl overflow-hidden shadow-lg relative fade-in" style="animation-delay: 0.4s;">
+                    <div class="project-inner w-full h-full">
+                        <div class="project-front bg-gradient-to-br from-green-50 to-blue-50 p-6 flex flex-col justify-between h-full">
+                            <div>
+                                <div class="flex items-center justify-center w-16 h-16 bg-white rounded-lg shadow-md mb-4">
+                                    <i class="fas fa-cake text-green-500 text-2xl"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2">Age Calculator</h3>
+                                <p class="text-gray-600">Interactive interface to calculate exact age.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded-full">HTML</span>
+                                <span class="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded-full">CSS</span>
+                                <span class="px-2 py-1 bg-green-100 text-green-800 text-xs rounded-full">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-back bg-gradient-to-br from-green-500 to-blue-600 text-white p-6 flex flex-col justify-center items-center">
+                            <h3 class="text-xl font-bold mb-4 text-center">Age Calculator</h3>
+                            <p class="text-center mb-6">Created a Age Calculator that can calculate their precise age, view days until their next birthday. Built with HTML, Tailwind CSS, and JavaScript, with modern UI design and responsive layout.</p>
+                            <a href="https://github.com/nikitadas286/Age_Calculator" class="px-4 py-2 bg-white text-green-600 rounded-full font-medium">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- project 4 -->
+                 <div class="project-card h-80 rounded-xl overflow-hidden shadow-lg relative fade-in" style="animation-delay: 0.4s;">
+                    <div class="project-inner w-full h-full">
+                        <div class="project-front bg-gradient-to-br from-green-50 to-blue-50 p-6 flex flex-col justify-between h-full">
+                            <div>
+                                <div class="flex items-center justify-center w-16 h-16 bg-white rounded-lg shadow-md mb-4">
+                                    <i class="fas fa-book text-green-500 text-2xl"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2">My Diary App</h3>
+                                <p class="text-gray-600">Interactive diary to store emotions.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded-full">HTML</span>
+                                <span class="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded-full">CSS</span>
+                                <span class="px-2 py-1 bg-green-100 text-green-800 text-xs rounded-full">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-back bg-gradient-to-br from-green-500 to-blue-600 text-white p-6 flex flex-col justify-center items-center">
+                            <h3 class="text-xl font-bold mb-4 text-center">My Diary App</h3>
+                            <p class="text-center mb-6">My Diary is a beautifully designed personal journaling app that helps you reflect, record, and organize your thoughts, moods, and daily tasks — all in one private and secure place.</p>
+                            <a href="https://github.com/nikitadas286/My_Diary_App" class="px-4 py-2 bg-white text-green-600 rounded-full font-medium">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- project 5 -->
+                 <div class="project-card h-80 rounded-xl overflow-hidden shadow-lg relative fade-in" style="animation-delay: 0.2s;">
+                    <div class="project-inner w-full h-full">
+                        <div class="project-front bg-gradient-to-br from-pink-50 to-purple-50 p-6 flex flex-col justify-between h-full">
+                            <div>
+                                <div class="flex items-center justify-center w-16 h-16 bg-white rounded-lg shadow-md mb-4">
+                                    <i class="fas fa-burger text-pink-500 text-2xl"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2">Burger Billing App</h3>
+                                <p class="text-gray-600">Simpler interface for billing section</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded-full">HTML</span>
+                                <span class="px-2 py-1 bg-yellow-100 text-yellow-800 text-xs rounded-full">CSS</span>
+                                <span class="px-2 py-1 bg-red-100 text-red-800 text-xs rounded-full">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-back bg-gradient-to-br from-pink-500 to-purple-600 text-white p-6 flex flex-col justify-center items-center">
+                            <h3 class="text-xl font-bold mb-4 text-center">Burger Billing App</h3>
+                            <p class="text-center mb-6">Burger Palace Billing App is a user-friendly application designed by HTML , CSS and JavaScript to simplify order management and billing for fast-food restaurants. It allows staff to quickly take customer orders, calculate totals with tax, apply discounts, and generate receipts.</p>
+                            <a href="https://github.com/nikitadas286/Burger_Billing_App" class="px-4 py-2 bg-white text-pink-600 rounded-full font-medium">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="project-card h-80 rounded-xl overflow-hidden shadow-lg relative fade-in">
+                    <div class="project-inner w-full h-full">
+                        <div class="project-front bg-gradient-to-br from-blue-50 to-purple-50 p-6 flex flex-col justify-between h-full">
+                            <div>
+                                <div class="flex items-center justify-center w-16 h-16 bg-white rounded-lg shadow-md mb-4">
+                                    <i class="fas fa-brain text-blue-500 text-2xl"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2">Memory Card Game</h3>
+                                <p class="text-gray-600">A basic Memory card game.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded-full">HTML</span>
+                                <span class="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded-full">CSS</span>
+                                <span class="px-2 py-1 bg-green-100 text-green-800 text-xs rounded-full">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-back bg-gradient-to-br from-blue-500 to-purple-600 text-white p-6 flex flex-col justify-center items-center">
+                            <h3 class="text-xl font-bold mb-4 text-center">Memory Card Game</h3>
+                            <p class="text-center mb-6">A memory card game has interactive UI with sound effect, can check Leaderboard</p>
+                            <a href="https://github.com/nikitadas286/Memory-Card-Game" class="px-4 py-2 bg-white text-blue-600 rounded-full font-medium">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://github.com/nikitadas286" class="px-6 py-3 border-2 border-gray-300 text-gray-700 rounded-full font-medium hover:bg-gray-100 transition-all duration-300 inline-flex items-center">
+                    <i class="fas fa-folder-open mr-2"></i>
+                    View All Projects
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Section -->
+<section id="certificates" class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-16 gradient-text fade-in">My Certificates</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Certificate Card 1 -->
+            <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center fade-in">
+                <i class="fas fa-certificate text-4xl text-blue-500 mb-4"></i>
+                <h3 class="text-xl font-semibold mb-2 text-center">Full Stack Web Development</h3>
+                <p class="text-gray-600 mb-4 text-center">Great Learning | 2025</p>
+                <a href="Nikita Das_ full_stack_develepor.pdf" target="_blank"
+                   class="px-4 py-2 bg-gradient-to-r from-blue-500 to-purple-600 text-white rounded-full font-medium btn-animate">
+                    View Certificate
+                </a>
+            </div>
+            <!-- Certificate Card 2 -->
+            <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center fade-in" style="animation-delay: 0.2s;">
+                <i class="fas fa-certificate text-4xl text-purple-500 mb-4"></i>
+                <h3 class="text-xl font-semibold mb-2 text-center">Python Programming</h3>
+                <p class="text-gray-600 mb-4 text-center">Ardent Academy | 2023</p>
+                <a href="doc.pdf" target="_blank"
+                   class="px-4 py-2 bg-gradient-to-r from-blue-500 to-purple-600 text-white rounded-full font-medium btn-animate">
+                    View Certificate
+                </a>
+            </div>
+            <!-- Certificate Card 3 -->
+            <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center fade-in" style="animation-delay: 0.4s;">
+                <i class="fas fa-certificate text-4xl text-pink-500 mb-4"></i>
+                <h3 class="text-xl font-semibold mb-2 text-center">GenAI Powered Data Analytics Job Simulation</h3>
+                <p class="text-gray-600 mb-4 text-center">Tata | 2025</p>
+                <a href="Gen AI.pdf" target="_blank"
+                   class="px-4 py-2 bg-gradient-to-r from-blue-500 to-purple-600 text-white rounded-full font-medium btn-animate">
+                    View Certificate
+                </a>
+            </div>
+            <!-- Add -->
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 gradient-text fade-in">Get In Touch</h2>
+            
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2 fade-in">
+                    <h3 class="text-xl font-semibold mb-6">Contact Information</h3>
+                    <p class="text-gray-600 mb-8">Feel free to reach out to me for any questions or opportunities. I'm always open to discussing new projects, creative ideas or opportunities to be part of your vision.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-blue-500"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Email</h4>
+                                <a href="mailto:nikitaldas31@gmail.com" class="text-gray-600 hover:text-blue-500">nikitaldas31@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center mr-4">
+                                <i class="fas fa-phone-alt text-purple-500"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Phone</h4>
+                                <a href="+91 9527239867" class="text-gray-600 hover:text-purple-500">+91 9527239867</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-pink-100 flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-pink-500"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Location</h4>
+                                <p class="text-gray-600">Kolkata, India</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <h4 class="font-medium mb-4">Follow Me</h4>
+                        <div class="flex space-x-4">
+                            <a href="https://www.linkedin.com/in/nikita-das-91786b2b3/" class="w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center hover:bg-blue-100 transition-colors">
+                                <i class="fab fa-linkedin-in text-blue-600"></i>
+                            </a>
+                            <a href="https://github.com/nikitadas286" class="w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center hover:bg-gray-800 transition-colors">
+                                <i class="fab fa-github text-gray-800"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center hover:bg-pink-600 transition-colors">
+                                <i class="fab fa-instagram text-pink-600"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 fade-in" style="animation-delay: 0.3s;">
+                    <form class="bg-white p-8 rounded-xl shadow-lg" action="contact_submit.php" method="POST" novalidate>
+  <!-- honeypot (hidden to users) -->
+  <input type="text" name="website" tabindex="-1" autocomplete="off" style="display:none">
+
+  <div class="mb-6">
+    <label for="name" class="block text-gray-700 font-medium mb-2">Your Name</label>
+    <input type="text" id="name" name="name" required
+           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+           placeholder="Your name">
+  </div>
+
+  <div class="mb-6">
+    <label for="email" class="block text-gray-700 font-medium mb-2">Your Email</label>
+    <input type="email" id="email" name="email" required
+           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+           placeholder="Your email">
+  </div>
+
+  <div class="mb-6">
+    <label for="subject" class="block text-gray-700 font-medium mb-2">Subject</label>
+    <input type="text" id="subject" name="subject" required
+           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+           placeholder="Project Inquiry">
+  </div>
+
+  <div class="mb-6">
+    <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+    <textarea id="message" name="message" rows="5" required
+              class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              placeholder="Your message here..."></textarea>
+  </div>
+
+  <button type="submit"
+          class="w-full bg-gradient-to-r from-blue-500 to-purple-600 text-white py-3 px-6 rounded-lg font-medium hover:shadow-lg transition-all duration-300">
+    Send Message
+  </button>
+</form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="text-2xl font-bold gradient-text mb-2">Nikita Laki Das</div>
+                    <p class="text-gray-400">Full Stack Developer</p>
+                </div>
+                
+                <div class="flex flex-col items-center md:items-end">
+                    <div class="flex space-x-6 mb-4">
+                        <a href="https://www.linkedin.com/in/nikita-das-91786b2b3/" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/nikitadas286" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-600 text-white rounded-full shadow-lg hidden items-center justify-center">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
